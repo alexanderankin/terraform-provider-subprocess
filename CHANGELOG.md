@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/alexanderankin/terraform-provider-subprocess/compare/v0.2.0...v0.2.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* supervise subprocesses ([#5](https://github.com/alexanderankin/terraform-provider-subprocess/issues/5)) ([b233b69](https://github.com/alexanderankin/terraform-provider-subprocess/commit/b233b69615f04b8eb937c9f1a915971b25ebb92c))
+
 ## [0.2.0](https://github.com/alexanderankin/terraform-provider-subprocess/compare/v0.1.1...v0.2.0) (2026-10-30)
 
 
